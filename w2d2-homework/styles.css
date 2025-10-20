@@ -1,0 +1,1003 @@
+/* Header */
+header {
+    width: 100%;
+    min-height: 400px;
+    padding-top: 3em;
+}
+
+#home header {
+    background: lightgrey url(images/cliff_ocean.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    position: relative;
+    margin-bottom: -400px;
+}
+
+#home main.content-container {
+    margin-top: 300px !important;
+}
+
+
+
+#cliffs header {
+    background: no-repeat lightgrey url(images/forest_cliff.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 50vh;
+    position: relative;
+    margin-bottom: -400px;
+}
+
+#cliffs main {
+    margin-top: 300px;
+}
+
+#activities header {
+    background: no-repeat lightgrey url(images/runfly.jpg);
+    background-size: cover;
+    background-position: top center;
+    height: auto !important;
+    position: relative;
+    margin-bottom: -400px;
+}
+
+#activities main {
+    margin-top: 300px;
+}
+
+#contact header {
+    background: no-repeat lightgrey url(images/cliff_rock.jpg);
+    background-size: cover;
+    background-position: top center;
+    height: 50vh;
+    position: relative;
+    margin-bottom: -400px;
+}
+
+/* Navbar Styles */
+.navbar {
+    background-color: rgba(38, 41, 61, 0.7) !important;
+    width: 700px;
+    margin: 2em auto 0 auto; /* Keeps the vertical margin from the top */
+    min-height: 100px;
+    height: 100px;
+    border-radius: 5px;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* Remove any position: relative and top offsets from here */
+}
+
+/* Custom navigation overlay */
+.custom-nav {
+    /* Use transform instead of negative margin or top offset */
+    /*transform: translateY(-400px);*/
+}
+
+/* The rest of your navbar styles remain unchanged */
+.container {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+}
+
+.navbar-brand {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand img {
+    width: 100px;
+    height: 100px;
+    min-width: 100px;
+    min-height: 100px;
+    margin-right: 2em;
+}
+
+.navbar-nav .nav-item {
+    padding: 0 25px;
+    line-height: 84px;
+    border-left: 1px solid rgba(202, 204, 202, 0.6);
+}
+
+.navbar-nav .nav-item:first-child {
+    border-left: none;
+}
+
+.navbar-nav .nav-link {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: rgb(255, 255, 255) !important;
+    font-weight: 400;
+    transition: color 0.3s ease-in-out;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #9ed034 !important;
+}
+
+.navbar-nav .nav-item.active {
+    background: #9ed034;
+}
+
+.navbar-nav .nav-item.active .nav-link {
+    color: white !important;
+}
+
+.navbar-toggler {
+    border: none;
+    outline: none;
+}
+
+.navbar-brand,
+.navbar-toggler {
+    display: flex;
+    align-items: center;
+    height: 100px;
+}
+
+.navbar-toggler {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: rgba(38, 41, 61, 0.7) !important;
+    }
+  }
+  
+
+
+
+/* Main */
+
+
+main {
+    padding: 3em 6em 3em 5.5em;
+    margin: 2em 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main h1 {
+    font-size: 2.5em;
+    padding-bottom: 0.5em;
+    color: #9ed034;
+    text-align: center;
+}
+
+main h2 {
+    font-size: 1.7em;
+}
+
+/* Ensure main content is centered without affecting navbar */
+main.content-container {
+    max-width: 900px !important; /* Ensure Bootstrap doesn't override */
+    margin: 0 auto !important; /* Force centering */
+    padding-left: 15px !important;
+    padding-right: 15px !important;
+}
+
+/* Style for content blocks */
+.content-block {
+    padding: 20px;
+    text-align: justify;
+    border: 1px solid #ccc; /* Adds a thin border */
+    border-radius: 5px; /* Rounds corners slightly */
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); /* Adds subtle shadow */
+    background-color: #fff; /* Ensures a white background */
+    margin-bottom: 10px; /* Adds spacing when stacked */
+}
+
+
+/* Center the <h2> inside each block */
+.content-block h2 {
+    text-align: center;
+    margin-bottom: 15px; /* Adds spacing below the heading */
+}
+
+
+
+
+
+
+
+
+/* Partners Section */
+/* Ensure the section takes full width */
+.full-width-section {
+    width: 100%; /* Full width of the screen */
+    background-color: #4288C3;
+    padding: 2em 0; /* Keep the original padding */
+}
+
+/* Keep the container centered */
+.full-width-section .container {
+    max-width: 1200px; /* Restricts content width for better readability */
+    margin: 0 auto; /* Centers the content inside */
+}
+
+/* Ensures partner images are evenly spaced */
+.partner-img {
+    width: 90px; /* Fixed size for uniformity */
+    height: 90px;
+    object-fit: contain; /* Ensures images maintain aspect ratio */
+    border-radius: 50%; /* Keeps circular shape */
+    background-color: #fff; /* Keeps the white background */
+    padding: 15px; /* Adds spacing inside the circle */
+    display: block; /* Ensures proper spacing inside flexbox */
+    margin: auto; /* Centers the images */
+    margin-bottom: 20px;
+}
+
+/* Adjust spacing between rows */
+@media (max-width: 767px) {
+    .partner-img {
+        margin-bottom: 15px; /* Adds space between stacked images */
+    }
+}
+
+
+
+
+/* Footer Styles */
+.footer-container {
+    width: 100%;
+    background-color: #ecfab8;
+    padding: 1.5em 0;
+}
+
+/* Footer Content Wrapper */
+.footer-container .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1em 0;
+}
+
+/* Copyright Text */
+.footer-copy {
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Social Icons */
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.footer-social .fa {
+    padding: 12px;
+    font-size: 16px;
+    width: 40px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 50%;
+}
+
+/* Social Media Colors */
+.footer-social .fa-facebook {
+    background: #3B5998;
+    color: white;
+}
+
+.footer-social .fa-twitter {
+    background: #55ACEE;
+    color: white;
+}
+
+.footer-social .fa-instagram {
+    background: #125688;
+    color: white;
+}
+
+/* Disclaimer Section */
+.footer-disclaimer {
+    text-align: center;
+    padding: 1em 0;
+    font-size: 0.85em;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .footer-container .row {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-copy {
+        margin-bottom: 10px;
+    }
+
+    .footer-social {
+        justify-content: center;
+    }
+}
+
+/* Adjust the copyright text alignment on medium screens */
+@media (min-width: 768px) {
+    .footer-copy {
+        padding-left: 8em; /* Moves the copyright text slightly to the right */
+    }
+}
+
+/* Keep the social icons aligned correctly */
+@media (min-width: 768px) {
+    .footer-social {
+        display: flex;
+        justify-content: flex-end; /* Aligns icons to the right */
+        padding-right: 8em;
+    }
+}
+
+
+
+/* Home */
+
+
+
+/* ACTIVATE BELOW WHEN TESTING NAVIGATION AND OTHERS FOR RWD */
+
+/* Media Queries */
+/*@media (max-width: 768px) {
+    footer #nondisclaimer .copy {
+        padding: 3.5em 0em 3.5em 0em;
+        text-align: center;
+        float: none;
+        font-size: 0.9em;
+      }
+      footer #nondisclaimer .social {
+        padding: 2.5em 0;
+        margin: 0;
+        text-align: center;
+        float: none;
+      }
+}
+
+@media (max-width: 992px) {
+    .logo img {
+        position: relative;
+        bottom: 8px;
+    }
+    .main-menu {
+        width: 200px;
+        background-color:rgb(255, 255, 255);
+        position: absolute;
+        right: 1.7em;
+      }
+      .main-menu ul li {
+        border-bottom: 1px solid rgba(202, 204, 202, 0.6);
+      }
+      main {
+        padding: 3em 1em 3em 1em;
+        margin: 0;
+      }
+      #home .main-col-content {
+        padding: 25px;
+        min-height: 450px;
+        margin-top: 1em;
+      }
+} */
+
+/* Ensure Collapsed Menu Doesn't Shift */
+/* Medium Screens (768px - 991px) */
+@media (max-width: 991px) {
+    .navbar {
+        width: 60%; /* Reduce width to 60% of screen */
+        height: 100px; /* Keep height consistent */
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+
+    .navbar-brand {
+        padding-left: 15px; /* Keep consistent left spacing */
+    }
+
+    .navbar-toggler {
+        margin-right: 15px; /* Adjust position */
+        height: 40px;
+    }
+
+    .navbar-collapse {
+        padding-top: 0;
+        padding-bottom: 0;
+    }
+}
+
+/* Small Screens (576px - 767px) */
+@media (max-width: 767px) {
+    .navbar {
+        width: 80%; /* Reduce width further */
+        height: 80px; /* Reduce height slightly */
+        padding: 0 10px;
+    }
+
+    .navbar-brand {
+        padding-left: 5px; /* Reduce spacing */
+    }
+
+    .navbar-toggler {
+        position: absolute;
+        right: 10px; /* Lock to right */
+        top: 50%;
+        transform: translateY(-50%); /* Keep it centered */
+        height: 40px;
+    }
+}
+
+/* Extra Small Screens (< 576px) */
+@media (max-width: 575px) {
+    .navbar {
+        width: 90%; /* Prevent full width */
+        height: 70px; /* Adjust height */
+        padding: 0 5px;
+    }
+
+    .navbar-brand img {
+        width: 80px; /* Reduce logo size for very small screens */
+        height: 80px;
+    }
+
+    .navbar-toggler {
+        right: 5px; /* Adjust position */
+        height: 35px; /* Reduce toggler size */
+    }
+}
+
+/* Customize the Mobile Dropdown Menu */
+@media (max-width: 991px) {
+    .navbar-collapse {
+        width: 200px !important; /* Set dropdown width */
+        background: rgba(255, 255, 255, 0.9); /* Slight transparency */
+        border-radius: 5px; /* Add rounded corners */
+        position: absolute;
+        right: 10px; /* Align to the right */
+        top: 100%; /* Position below the navbar */
+        box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); /* Soft shadow for better visibility */
+    }
+
+    .navbar-nav {
+        display: block;
+        width: 100%;
+    }
+
+    .navbar-nav .nav-item {
+        width: 100%;
+        text-align: left; /* Align text inside */
+        border: none; /* Remove borders */
+        padding: 5px 0; /* Reduce vertical padding */
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 14px;
+        padding: 8px 10px; /* Adjust padding */
+        line-height: 4;
+    }
+}
+
+
+
+/* Ensure content blocks take 90% width in two-column layout */
+@media (min-width: 768px) {
+    .content-block {
+        width: 100%; /* Each block takes 90% of its column */
+        margin: 0 auto; /* Centers the blocks within their columns */
+        display: flex;
+        flex-direction: column;
+    }
+}
+
+
+
+/*Cliff Photos - Cliff Page*/
+
+
+
+/* Centering Container */
+.center-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh; /* Full viewport height on larger screens */
+}
+
+/* Photo Grid */
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Two columns on larger screens */
+    gap: 30px; /* Spacing between images */
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 60px;
+}
+
+/* Photo Container */
+.photo-container {
+    display: flex;
+    flex-direction: column; /* Stacks the banner above the photo */
+    align-items: center;
+    overflow: hidden; /* Ensures elements don't overflow outside the container */
+    border-radius: 8px; /* Optional: Rounds corners of the entire container */
+}
+
+/* Title Banner */
+.title-banner {
+    width: 100%; /* Full width of the container */
+    background: #852b1b; /* Dark red background */
+    color: #fff; /* White text */
+    text-align: center;
+    padding: 8px 0; /* Adds vertical padding for the text */
+    font-size: 1rem; /* Adjust font size as needed */
+    font-weight: bold; /* Makes the text bold */
+    border-radius: 8px 8px 0 0; /* Rounds the top corners */
+}
+
+/* Photo */
+.photo-container img {
+    width: 100%; /* Full width of the container */
+    height: auto;
+    border-radius: 0 0 8px 8px; /* Rounds the bottom corners only */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Adds a shadow effect */
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 992px) {
+    .center-container {
+        height: auto; /* Allow container to expand with content */
+        padding: 20px 0; /* Optional: Adds vertical spacing */
+    }
+    
+    .photo-grid {
+        grid-template-columns: 1fr; /* Stack images in a single column */
+    }
+}
+
+@media (max-width: 992px) {
+    .photo-grid {
+        grid-template-columns: 1fr; /* Stack images in one column */
+        width: 100%; /* 100% width on smaller screens */
+    }
+}
+
+
+/*lightbox on cliff page*/
+/* --- Lightbox Overlay --- */
+#lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.8);  /* Semi-transparent dark background */
+    z-index: 9999;
+    padding: 10px;  /* 20px margin from the edge of the screen */
+    box-sizing: border-box;
+    
+    /* Use flexbox to center the image container */
+    display: none;           /* Hidden by default */
+    justify-content: center;
+    align-items: center;
+}
+
+
+  
+/* --- Image Container with White Borders --- */
+#lightbox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.8); /* dark overlay */
+    display: none; /* hidden by default */
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+  }
+  
+
+.lightbox-img-container {
+    position: relative;
+    /* White border: 10px on top/bottom, 5px on left/right */
+    border-top: 20px solid #fff;
+    border-bottom: 20px solid #fff;
+    border-left: 15px solid #fff;
+    border-right: 15px solid #fff;
+}
+  
+/* --- Enlarged Image Styling --- */
+.lightbox-img-container img {
+    display: block;
+    /* 
+       Available width: viewport width minus (2×20px lightbox padding + 2×5px for left/right borders)
+       = 100vw - 40px - 10px = calc(100vw - 50px)
+       
+       Available height: viewport height minus (2×20px lightbox padding + 2×10px for top/bottom borders)
+       = 100vh - 40px - 20px = calc(100vh - 60px)
+    */
+    max-width: calc(100vw - 50px);
+    max-height: calc(100vh - 60px);
+}
+  
+/* --- Close Button --- */
+.lightbox-img-container .close {
+    position: absolute;
+    top: -10px;   /* 10px down from the top edge of the container */
+    right: 0px;  /* 5px in from the right edge of the container */
+    background: #fff;
+    color: #000;
+    font-size: 24px;
+    font-weight: bold;
+    line-height: 0;
+    padding: 0;
+    cursor: pointer;
+    border-radius: 0%;
+}
+
+
+/*Activities*/
+#activities main h1 {
+    position: relative;
+    background-color: #fff; /* Matches form background */
+    padding: 0 0px; /* Add padding to maintain spacing */
+    display: inline-block; /* Shrink background to fit text */
+    z-index: 1; /* Ensure it appears above the form border */
+    color: #9ed034; 
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Table Responsive Styling */
+.table-responsive {
+    overflow-x: auto;
+    margin: 4em auto 0 auto;
+}
+
+table {
+    width: 100%; /* Allow table to scale */
+    max-width: 1000px; /* Prevent it from stretching too much */
+    margin: auto;
+}
+caption {
+    background: #852b1b;
+    color: #fff;
+    font-size: 1.3em;
+    font-weight: bold;
+    caption-side: top;
+    text-align: center;
+}
+/* Table Header & Cell Styling */
+thead {
+    background: #bde1ff;
+    text-align: center;
+}
+tbody {
+    background: #eeffe6;
+    text-align: center;
+}
+th, td {
+    padding: 20px;
+    border: solid 2px #852b1b !important;
+    height: 70px !important; /* Force fixed height */
+    display: table-cell; /* Ensures height applies correctly */
+    vertical-align: middle !important; /* Keep text centered */
+    text-align: center;
+}
+
+
+th:first-child {
+    background: #4977d1;
+    color: #fff;
+}
+td:first-child {
+    font-weight: bold;
+    background: #bde1ff;
+}
+
+/* Highlight Selected Cell */
+.selected {
+    background-color: #9ed034;
+    color: white;
+    font-weight: bold;
+}
+
+#activities main #displaySelected {
+    visibility: hidden;
+    margin: 0 auto;
+    width: 600px;
+    border: 2px solid #9ed034;
+    padding: 0.75em;
+}
+#activities main #displaySelected #result, #activities main #displaySelected #sendinfo {
+    display: inline-block;
+    margin: 0;
+}
+#activities main #result {
+    min-height: 50px;
+    width: 300px;
+    padding: 0;
+}
+#activities main #result h4 {
+    margin-bottom: 1em;
+    font-size: 1.15em;
+}
+#activities main #displaySelected #sendinfo input[type="email"] {
+    width: 200px;
+}
+
+/* Ensure Scrollbar Appears on Small Screens */
+@media (max-width: 768px) {
+    .table-responsive {
+        overflow-x: scroll;
+    }
+}
+
+
+
+/* Contact Main */
+/* General styles for the main content */
+#contact main {
+    font-family: Arial, Arial, Helvetica, sans-serif;
+    color: #333;
+    margin-left: 10px;
+    margin-right: 10px;
+    margin-top: 100px;
+    line-height: 1.6;
+    margin-top: 300px;
+}
+
+
+
+/* Title style */
+#contact main h1 {
+    position: relative;
+    background-color: #fff; /* Matches form background */
+    padding: 0 0px; /* Add padding to maintain spacing */
+    display: inline-block; /* Shrink background to fit text */
+    z-index: 1; /* Ensure it appears above the form border */
+    color: #9ed034; 
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#contact main p {
+    font-size: 18px;
+    font-weight:100;
+}
+
+/* Contact information section */
+.contactinfo {
+    margin-bottom: 20px;
+}
+
+.contactinfo div {
+    margin: 5px 0;
+}
+
+.contactinfo span:first-child {
+    font-weight: bold;
+    color: black; 
+    font-size: 18px;
+}
+
+.contactinfo span:second-child {
+    color: black; 
+    font-size: 14px;
+}
+
+/* Form container styling */
+form {
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff; /* White background for form */
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* Fieldset and legend styles */
+fieldset {
+    border: 2px solid #9ed034; /* Lime green outline */
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #fff; /* Optional: White background for form */
+    margin: 0; /* Align with form */
+}
+
+legend {
+    color: #4977D1; /* Smooth blue color */
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 10px; /* Optional: Slight spacing from the left */
+    padding: 0 10px; /* Add spacing around the text */
+    background-color: #fff; /* Match the background color */
+    border-radius: 4px; /* Optional: Smooth border for legend */
+    line-height: 1.5; /* Center vertically */
+}
+
+
+/* Input fields, textareas, and select boxes */
+input[type="text"], input[type="email"], textarea, select {
+    width: 50%;
+    padding: 8px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Style for textareas */
+textarea {
+    resize: vertical;
+    height: 80px;
+}
+
+.radios {
+    display: flex; /* Flexbox layout for horizontal alignment */
+    align-items: center; /* Vertically center-align question and options */
+    margin-bottom: 15px;
+}
+
+.radios label {
+    margin-right: 15px; /* Add spacing between the question and the options */
+}
+
+.radio-options {
+    display: flex; /* Ensure radio buttons are horizontally aligned */
+    gap: 15px; /* Add spacing between each radio button and its label */
+}
+
+.radio-options label {
+    display: flex; /* Use flexbox to align the button and label horizontally */
+    align-items: center; /* Vertically align the radio button with the text */
+    gap: 5px; /* Add spacing between the button and the label text */
+    margin: 0; /* Remove any extra margins */
+}
+
+
+.radio-options input {
+    margin-right: 5px; /* Space between the button and its text */
+}
+
+
+/* Select menu style */
+.selectmenu {
+    margin-bottom: 15px;
+}
+
+/* Submit button style */
+/* Ensure the button container aligns properly */
+form .button {
+    display: flex; /* Enables flexible alignment */
+    justify-content: flex-end; /* Aligns the button to the right */
+    width: 50%; /* Ensures the container spans the form width */
+    margin-top: 80px; /* Optional: Add space above the button */
+}
+
+/* Submit button style */
+form .button input[type="submit"] {
+    background-color: #4977D1; /* Smooth blue */
+    color: #fff; /* White text */
+    font-size: 16px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+/* Hover effect for the submit button */
+form .button input[type="submit"]:hover {
+    background-color: #375b9b; /* Darker blue on hover */
+}
+
+
+/* Align all elements to the left */
+form label, input, textarea, select {
+    text-align: left;
+    display: block;
+    margin-bottom: 10px; /* Add consistent spacing below form elements */
+}
+
+/* Margin between sections */
+form .textbox, .radios, .selectmenu, .commentbox, .button {
+    margin-bottom: 20px;
+}
+
+/* Ensure the form is the positioned container */
+form {
+    position: relative;
+}
+
+/* Position .randomcode so its right edge aligns with the 50% mark of the form */
+.randomcode {
+    position: absolute;
+    bottom: 120px;      /* Adjust as needed */
+    left: 50%;         /* Start at the 50% mark of the form */
+    transform: translateX(-100%);  /* Shift it left so that its right edge is at left: 50% */
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Optional styling for the random code elements */
+.randomcode input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 150px;
+}
+
+.randomcode #codes {
+    display: inline-block;    /* Makes the element behave like a box */
+    padding: 8px 12px;        /* Adds space inside the box */
+    border: 1px solid #4977D1;/* Gives the box a border with the same blue color */
+    border-radius: 4px;       /* Rounds the corners of the box */
+    background-color: #f9f9f9;/* Optional: light background color for contrast */
+    font-size: 16px;
+    font-weight: bold;
+    color: #4977D1;
+    margin: 0;
+}
+
+@media (max-width: 1199px) {
+    /* Make form inputs full width on smaller screens */
+    input[type="text"], 
+    input[type="email"], 
+    textarea, 
+    select {
+        width: 100%; /* Full width */
+        max-width: 100%; /* Prevents any restriction */
+    }
+
+    /* Adjust radios for stacking */
+    .radios {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .radio-options {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    .randomcode {
+        position: absolute;
+        bottom: 120px;      /* Adjust as needed */
+        left: 90%;         /* Start at the 50% mark of the form */
+        transform: translateX(-100%);  /* Shift it left so that its right edge is at left: 50% */
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+    /* Ensure the button container aligns items to the right */
+    form .button {
+        display: flex;
+        justify-content: flex-end; /* Align button to the right */
+        width: 100%; /* Make sure it spans full width */
+    }
+    
+    form .button button {
+        width: auto; /* Keeps natural button size */
+    }
+}
+
+/* Keep the random code input from exceeding the form width */
+@media (max-width: 788px) {
+    .randomcode input[type="text"] {
+        width: 100px; /* Reduce width for smaller screens */
+    }
+}
